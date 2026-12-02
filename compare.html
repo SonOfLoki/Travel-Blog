@@ -1,15 +1,26 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Compare Packages | Wise Travel</title>
+
+    <!-- Main website stylesheet -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Comparison page stylesheet -->
+    <link rel="stylesheet" href="compare.css">
+
+    <!-- JavaScript connection -->
     <script src="compare.js" defer></script>
 </head>
 
 <body>
+
+    <!-- Header and navigation -->
 
     <header>
         <h1>Wise Travel</h1>
@@ -26,19 +37,42 @@
 
     <main>
 
+        <!-- Page introduction -->
+
         <section class="page-intro">
+
             <h2>Compare Travel Packages</h2>
-            <p>Compare our travel packages and choose the best option for your budget.</p>
+
+            <p>
+                Compare our travel packages and choose
+                the best option for your budget.
+            </p>
+
         </section>
+
+
+        <!-- Package comparison section -->
 
         <section class="comparison-section">
 
             <h2>Package Comparison</h2>
 
+            <p>
+                Explore the differences between our travel packages,
+                including prices, accommodation and activities.
+            </p>
+
+            <!-- Table container -->
+
             <div class="table-container">
 
                 <table class="comparison-table">
-                    <caption>Wise Travel Package Comparison</caption>
+
+                    <caption>
+                        Wise Travel Package Comparison
+                    </caption>
+
+                    <!-- Table column headings -->
 
                     <thead>
                         <tr>
@@ -50,12 +84,17 @@
                     </thead>
 
                     <tbody>
+
+                        <!-- Destination countries -->
+
                         <tr>
                             <th scope="row">Destination</th>
                             <td>Canada</td>
                             <td>United Arab Emirates</td>
                             <td>Indonesia</td>
                         </tr>
+
+                        <!-- Duration of each package -->
 
                         <tr>
                             <th scope="row">Duration</th>
@@ -64,12 +103,16 @@
                             <td>7 Nights</td>
                         </tr>
 
-                        <tr>
+                        <!-- Highlighted package prices -->
+
+                        <tr class="price-row">
                             <th scope="row">Price per Person</th>
                             <td>CAD $899</td>
                             <td>CAD $2,199</td>
                             <td>CAD $1,999</td>
                         </tr>
+
+                        <!-- Hotel accommodation -->
 
                         <tr>
                             <th scope="row">Hotel</th>
@@ -78,12 +121,16 @@
                             <td>4-Star Resort</td>
                         </tr>
 
+                        <!-- Activities included -->
+
                         <tr>
                             <th scope="row">Activities</th>
                             <td>Sightseeing Tour</td>
                             <td>Desert Safari</td>
                             <td>Island Tour</td>
                         </tr>
+
+                        <!-- Breakfast information -->
 
                         <tr>
                             <th scope="row">Breakfast</th>
@@ -92,6 +139,8 @@
                             <td>Included</td>
                         </tr>
 
+                        <!-- Airport transfer information -->
+
                         <tr>
                             <th scope="row">Airport Transfer</th>
                             <td>Not Included</td>
@@ -99,18 +148,31 @@
                             <td>Included</td>
                         </tr>
 
+                        <!-- Booking inquiry links -->
+
                         <tr>
                             <th scope="row">Booking</th>
+
                             <td>
-                                <a href="booking.html" class="travel-btn">Book Now</a>
+                                <a href="booking.html" class="travel-btn">
+                                    Book Now
+                                </a>
                             </td>
+
                             <td>
-                                <a href="booking.html" class="travel-btn">Book Now</a>
+                                <a href="booking.html" class="travel-btn">
+                                    Book Now
+                                </a>
                             </td>
+
                             <td>
-                                <a href="booking.html" class="travel-btn">Book Now</a>
+                                <a href="booking.html" class="travel-btn">
+                                    Book Now
+                                </a>
                             </td>
+
                         </tr>
+
                     </tbody>
 
                 </table>
@@ -119,29 +181,68 @@
 
         </section>
 
+
+        <!-- Travel cost calculator -->
+
         <section class="calculator">
 
             <h2>Travel Cost Calculator</h2>
-            <p>Calculate the estimated cost of your next trip.</p>
+
+            <p>
+                Calculate the estimated cost of your next trip.
+            </p>
 
             <form id="travelForm">
 
-                <label for="package">Select a Travel Package:</label>
+                <!-- Travel package selection -->
+
+                <label for="package">
+                    Select a Travel Package:
+                </label>
 
                 <select id="package">
-                    <option value="0">Banff Escape - $899</option>
-                    <option value="1">Dubai Adventure - $2199</option>
-                    <option value="2">Bali Getaway - $1999</option>
+
+                    <option value="0">
+                        Banff Escape - $899
+                    </option>
+
+                    <option value="1">
+                        Dubai Adventure - $2199
+                    </option>
+
+                    <option value="2">
+                        Bali Getaway - $1999
+                    </option>
+
                 </select>
 
-                <label for="travellers">Number of Travellers:</label>
 
-                <input type="number" id="travellers"
-                       min="1" value="1" required>
+                <!-- Number of travellers -->
 
-                <button type="button" id="calculateButton">
+                <label for="travellers">
+                    Number of Travellers:
+                </label>
+
+                <input type="number"
+                       id="travellers"
+                       min="1"
+                       step="1"
+                       value="1"
+                       required>
+
+
+                <!-- Button that calls the JavaScript function -->
+
+                <button type="button"
+                        id="calculateButton"
+                        onclick="calculateTotal()">
+
                     Calculate Total
+
                 </button>
+
+
+                <!-- Display the calculated travel cost -->
 
                 <p id="result" aria-live="polite"></p>
 
@@ -149,16 +250,28 @@
 
         </section>
 
+
+        <!-- Important travel information -->
+
         <p class="demo-notice">
+
             Prices are illustrative estimates in Canadian dollars.
             Flights and additional expenses are not included.
+
         </p>
 
     </main>
 
+
+    <!-- Website footer -->
+
     <footer>
+
         <p>&copy; 2026 Wise Travel. All rights reserved.</p>
+
     </footer>
 
 </body>
+
 </html>
+

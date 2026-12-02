@@ -182,3 +182,14 @@ footer p {
         font-size: 15px;
     }
 }
+/* Control the size of travel deal pictures */
+
+.deal-image {
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
