@@ -8,36 +8,29 @@
 
     <title>Compare Packages | Wise Travel</title>
 
-    <!-- Main website stylesheet -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Comparison page stylesheet -->
     <link rel="stylesheet" href="compare.css">
 
-    <!-- JavaScript connection -->
     <script src="compare.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Header and navigation -->
-
     <header>
-        <h1>Wise Travel</h1>
-
-        <nav>
+        <p class="brand">WiseTravel <span aria-hidden="true">✈</span></p>
+        <p class="tagline">Explore More, Spend Less</p>
+        <nav aria-label="Main navigation">
             <a href="index.html">Home</a>
-            <a href="destinations.html">Destinations</a>
+            <a href="Destinations.html">Destinations</a>
             <a href="deals.html">Travel Deals</a>
-            <a href="compare.html" class="active">Compare</a>
+            <a href="compare.html" aria-current="page">Compare Packages</a>
             <a href="booking.html">Booking Inquiry</a>
             <a href="about.html">About Us</a>
         </nav>
     </header>
 
     <main>
-
-        <!-- Page introduction -->
 
         <section class="page-intro">
 
@@ -50,9 +43,6 @@
 
         </section>
 
-
-        <!-- Package comparison section -->
-
         <section class="comparison-section">
 
             <h2>Package Comparison</h2>
@@ -62,8 +52,6 @@
                 including prices, accommodation and activities.
             </p>
 
-            <!-- Table container -->
-
             <div class="table-container">
 
                 <table class="comparison-table">
@@ -71,8 +59,6 @@
                     <caption>
                         Wise Travel Package Comparison
                     </caption>
-
-                    <!-- Table column headings -->
 
                     <thead>
                         <tr>
@@ -85,16 +71,12 @@
 
                     <tbody>
 
-                        <!-- Destination countries -->
-
                         <tr>
                             <th scope="row">Destination</th>
                             <td>Canada</td>
                             <td>United Arab Emirates</td>
                             <td>Indonesia</td>
                         </tr>
-
-                        <!-- Duration of each package -->
 
                         <tr>
                             <th scope="row">Duration</th>
@@ -103,16 +85,12 @@
                             <td>7 Nights</td>
                         </tr>
 
-                        <!-- Highlighted package prices -->
-
                         <tr class="price-row">
                             <th scope="row">Price per Person</th>
                             <td>CAD $899</td>
                             <td>CAD $2,199</td>
                             <td>CAD $1,999</td>
                         </tr>
-
-                        <!-- Hotel accommodation -->
 
                         <tr>
                             <th scope="row">Hotel</th>
@@ -121,16 +99,12 @@
                             <td>4-Star Resort</td>
                         </tr>
 
-                        <!-- Activities included -->
-
                         <tr>
                             <th scope="row">Activities</th>
                             <td>Sightseeing Tour</td>
                             <td>Desert Safari</td>
                             <td>Island Tour</td>
                         </tr>
-
-                        <!-- Breakfast information -->
 
                         <tr>
                             <th scope="row">Breakfast</th>
@@ -139,16 +113,12 @@
                             <td>Included</td>
                         </tr>
 
-                        <!-- Airport transfer information -->
-
                         <tr>
                             <th scope="row">Airport Transfer</th>
                             <td>Not Included</td>
                             <td>Included</td>
                             <td>Included</td>
                         </tr>
-
-                        <!-- Booking inquiry links -->
 
                         <tr>
                             <th scope="row">Booking</th>
@@ -181,9 +151,6 @@
 
         </section>
 
-
-        <!-- Travel cost calculator -->
-
         <section class="calculator">
 
             <h2>Travel Cost Calculator</h2>
@@ -193,8 +160,6 @@
             </p>
 
             <form id="travelForm">
-
-                <!-- Travel package selection -->
 
                 <label for="package">
                     Select a Travel Package:
@@ -216,9 +181,6 @@
 
                 </select>
 
-
-                <!-- Number of travellers -->
-
                 <label for="travellers">
                     Number of Travellers:
                 </label>
@@ -230,9 +192,6 @@
                        value="1"
                        required>
 
-
-                <!-- Button that calls the JavaScript function -->
-
                 <button type="button"
                         id="calculateButton"
                         onclick="calculateTotal()">
@@ -241,17 +200,11 @@
 
                 </button>
 
-
-                <!-- Display the calculated travel cost -->
-
                 <p id="result" aria-live="polite"></p>
 
             </form>
 
         </section>
-
-
-        <!-- Important travel information -->
 
         <p class="demo-notice">
 
@@ -261,9 +214,6 @@
         </p>
 
     </main>
-
-
-    <!-- Website footer -->
 
     <footer>
 

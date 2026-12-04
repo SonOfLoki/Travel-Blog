@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us &amp; Travel Guides | WiseTravel</title>
+    <link rel="stylesheet" href="travel-pages.css">
+    <link rel="stylesheet" href="about.css">
+    <script src="about.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="brand">WiseTravel <span aria-hidden="true">✈</span></p>
+        <p class="tagline">Explore More, Spend Less</p>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="Destinations.html">Destinations</a>
+            <a href="deals.html">Travel Deals</a>
+            <a href="compare.html">Compare Packages</a>
+            <a href="booking.html">Booking Inquiry</a>
+            <a href="about.html" aria-current="page">About Us</a>
+        </nav>
+    </header>
+    <main>
+        <h1>About Us &amp; Travel Guides</h1>
+        <section>
+            <h2>About WiseTravel</h2>
+            <div class="story">
+                <img src="travel-media/lake.jpg" alt="Two hikers looking across a mountain lake">
+                <p>WiseTravel helps visitors explore affordable Canadian and international travel packages. We’re Debra, Chinemerem and Keeler. We built this guide so you can compare what a trip costs, see what’s included and choose a destination that fits your budget.</p>
+            </div>
+        </section>
+        <section>
+            <h2>Travel Guides &amp; Tips</h2>
+            <div class="guide-buttons">
+                <button aria-controls="tips" aria-expanded="false">Travel Tips</button>
+                <button aria-controls="guides" aria-expanded="false">Destination Guides</button>
+                <button aria-controls="film" aria-expanded="false">Travel Video</button>
+            </div>
+            <section id="tips" class="guide-panel" hidden>
+                <h3>Travel tips</h3>
+                <ul><li>Compare the price per person and the number of nights together.</li>
+                    <li>Check whether breakfast, tours and airport transfers are included.</li>
+                    <li>Set aside part of your budget for meals and activities outside the package.</li></ul>
+                <a href="compare.html">Compare the sample packages</a>
+            </section>
+            <section id="guides" class="guide-panel" hidden>
+                <h3>Destination guides</h3>
+                <p>Start with Banff for mountain scenery, Vancouver for a waterfront city break or Toronto for its skyline. Farther afield, explore Dubai’s city sights, Bali’s terraces or Victoria Falls.</p>
+                <a href="Destinations.html">Read the destination guides</a>
+            </section>
+            <section id="film" class="guide-panel" hidden>
+                <h3>Travel video</h3>
+                <p>An 18-second silent photo tour of our six destinations.</p>
+                <video controls playsinline preload="none" poster="travel-media/lake.jpg" aria-label="WiseTravel destination photo tour">
+                    <source src="travel-media/travel-film.mp4" type="video/mp4">
+                </video>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <span>© 2026 WiseTravel</span> | <a href="booking.html">Contact Us</a> |
+        <button popovertarget="privacy">Privacy</button> | <button popovertarget="terms">Terms</button>
+    </footer>
+    <section id="privacy" popover><h2>Privacy</h2><p>Your inquiry details stay on this page and clear when you reload it.</p><button popovertarget="privacy" popovertargetaction="hide">Close</button></section>
+    <section id="terms" popover><h2>Terms</h2><p>All package prices are examples for this student project. Submitting an inquiry creates an on-screen preview only.</p><button popovertarget="terms" popovertargetaction="hide">Close</button></section>
+</body>
+</html>

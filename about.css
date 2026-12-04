@@ -1,0 +1,16 @@
+main > section { background: white; border-radius: 10px; padding: 20px; margin-bottom: 25px; box-shadow: 0 3px 10px rgb(0 0 0 / 8%); }
+main > section > h2 { margin-top: 0; }
+.guide-buttons button { border-radius: 6px; }
+.story { display: grid; grid-template-columns: 35% 1fr; gap: 5%; align-items: start; }
+.story img { width: 100%; display: block; border-radius: 8px; }
+.story p { margin: 8px 0; max-width: 60ch; }
+.guide-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.guide-buttons button { background: var(--pale); border: 1px solid var(--line); color: var(--navy); padding: 20px 8px; font-weight: bold; box-shadow: 0 2px 3px #172c4628; }
+.guide-buttons button:hover, .guide-buttons button[aria-expanded="true"] { background: #d2e4ee; }
+.guide-panel { margin-top: 16px; padding: 16px; border-left: 4px solid var(--blue); background: var(--pale); }
+.guide-panel h3 { margin: 0; }
+video { width: 100%; max-width: 640px; display: block; }
+@media (max-width: 600px) {
+    .story, .guide-buttons { grid-template-columns: 1fr; gap: 8px; }
+    .guide-buttons button { padding: 12px; }
+}

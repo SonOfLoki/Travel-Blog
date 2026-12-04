@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Booking Inquiry | WiseTravel</title>
+    <link rel="stylesheet" href="travel-pages.css">
+    <link rel="stylesheet" href="booking.css">
+    <script src="booking.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="brand">WiseTravel <span aria-hidden="true">✈</span></p>
+        <p class="tagline">Explore More, Spend Less</p>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="Destinations.html">Destinations</a>
+            <a href="deals.html">Travel Deals</a>
+            <a href="compare.html">Compare Packages</a>
+            <a href="booking.html" aria-current="page">Booking Inquiry</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Booking Inquiry</h1>
+        <div class="booking-layout">
+            <form id="inquiry">
+                <p>Tell us about your travel plans.</p>
+                <label for="full-name">Full name</label>
+                <input id="full-name" autocomplete="name" placeholder="Your name" pattern=".*\S.*" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <label for="destination">Destination</label>
+                <select id="destination" required>
+                    <option>Banff</option><option>Vancouver</option><option>Toronto</option>
+                    <option>Dubai</option><option>Bali</option><option>Victoria Falls</option>
+                </select>
+                <fieldset>
+                    <legend>Preferred travel dates</legend>
+                    <div class="dates">
+                        <label>From<input id="start" type="date" required></label>
+                        <label>To<input id="end" type="date" required></label>
+                    </div>
+                </fieldset>
+                <label for="guests">Number of travellers</label>
+                <input id="guests" type="number" min="1" step="1" value="2" required>
+                <button class="submit" type="submit">Submit Inquiry</button>
+                <p id="confirmation" role="status"></p>
+            </form>
+            <aside class="estimator">
+                <h2>Trip Cost Estimator</h2>
+                <div class="controls">
+                    <label for="package">Select package</label>
+                    <select id="package">
+                        <option value="">Choose a package</option>
+                        <option value="Banff" data-price="899" selected>Banff Escape – CAD $899</option>
+                        <option value="Dubai" data-price="2199">Dubai Adventure – CAD $2,199</option>
+                        <option value="Bali" data-price="1999">Bali Getaway – CAD $1,999</option>
+                    </select>
+                    <label for="estimate-guests">Number of travellers</label>
+                    <input id="estimate-guests" type="number" min="1" step="1" value="2">
+                    <div class="total">Estimated Total <output id="total" for="package estimate-guests">CAD $1,798</output></div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <span>© 2026 WiseTravel</span> | <a href="booking.html">Contact Us</a> |
+        <button popovertarget="privacy">Privacy</button> | <button popovertarget="terms">Terms</button>
+    </footer>
+    <section id="privacy" popover><h2>Privacy</h2><p>Your inquiry details stay on this page and clear when you reload it.</p><button popovertarget="privacy" popovertargetaction="hide">Close</button></section>
+    <section id="terms" popover><h2>Terms</h2><p>All package prices are examples for this student project. Submitting an inquiry creates an on-screen preview only.</p><button popovertarget="terms" popovertargetaction="hide">Close</button></section>
+</body>
+</html>

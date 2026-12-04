@@ -1,0 +1,22 @@
+.booking-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: start; }
+form, .estimator { min-width: 0; box-shadow: 0 3px 10px rgb(0 0 0 / 8%); }
+form { padding: 20px; background: white; border-radius: 10px; }
+form > p:first-child { margin: 0 0 15px; }
+label, legend { display: block; font-weight: bold; }
+input, select { display: block; width: 100%; min-width: 0; padding: 6px 10px; margin: 2px 0 8px; background: #f8fafc; border: 1px solid var(--line); border-radius: 3px; color: #172c46; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; }
+.dates { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dates label { font-size: .85rem; font-weight: normal; min-width: 0; }
+.submit { margin-top: 6px; padding: 10px 30px; color: white; background: var(--navy); border: 0; border-radius: 5px; font-weight: bold; }
+.estimator { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: white; }
+.estimator h2 { margin: 0; padding: 10px 20px; background: var(--navy); color: white; font: bold 1.5rem Arial, sans-serif; }
+.controls { padding: 16px 20px 20px; }
+.controls input, .controls select { background: white; margin-bottom: 12px; }
+.total { text-align: center; background: #e5f5e9; border: 1px solid #9bcba8; border-radius: 7px; padding: 12px; font-weight: bold; color: var(--navy); }
+output { display: block; font-size: clamp(1.3rem, 4vw, 2.4rem); overflow-wrap: anywhere; }
+#confirmation:not(:empty) { padding: 12px; background: #e6f3eb; }
+#confirmation:empty { margin: 0; }
+@media (max-width: 700px) { .booking-layout { grid-template-columns: 1fr; } }
+
+.submit:hover { background: #00334e; }

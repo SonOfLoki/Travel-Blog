@@ -20,19 +20,19 @@ header {
     background-color: #145374;
     color: white;
     text-align: center;
-    padding: 30px;
-}
-
-header h1 {
-    font-size: 36px;
-    margin-top: 0;
-    margin-bottom: 10px;
+    padding: 0;
 }
 
 header p {
     font-size: 18px;
     margin: 0;
 }
+
+header .brand { padding: 30px 15px 0; font-size: 36px; font-weight: bold; }
+header .tagline { padding: 10px 15px 30px; }
+nav a[aria-current="page"] { background: var(--blue); border-radius: 5px; }
+
+nav a:focus-visible { outline: 3px solid #f5bc50; outline-offset: 2px; }
 
 /* NAVIGATION BAR */
 
@@ -134,13 +134,8 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
-    header {
-        padding: 20px;
-    }
-
-    header h1 {
-        font-size: 28px;
-    }
+    header .brand { padding-top: 20px; font-size: 28px; }
+    header .tagline { padding-bottom: 20px; }
 
     header p {
         font-size: 16px;
