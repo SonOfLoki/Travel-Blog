@@ -188,3 +188,22 @@ footer p {
     display: block;
     margin: 20px auto;
 }
+    
+.welcome { display: flow-root; }
+.welcome img {
+    float: right;
+    width: 49%;
+    margin: 20px 0 12px 30px;
+    border-radius: 10px;
+}
+.deal-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 22px;
+}
+.deal-card { background: white; border-radius: 10px; overflow: hidden; }
+.deal-card img { width: 100%; aspect-ratio: 1.6; object-fit: cover; display: block; }
+.deal-content { padding: 0 20px 24px; }
+@media (max-width: 760px) {
+    .welcome img { float: none; width: 100%; margin: 0; }
+}

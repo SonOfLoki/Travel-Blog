@@ -1,0 +1,357 @@
+/* ===================================
+   PAGE INTRODUCTION
+   =================================== */
+
+.page-intro {
+    background-color: #e3eef5;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.page-intro h2 {
+    color: #125572;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.page-intro p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ===================================
+   PACKAGE COMPARISON SECTION
+   =================================== */
+
+.comparison-section {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.comparison-section h2 {
+    text-align: center;
+    color: #125572;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.comparison-section > p {
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+/* Table container */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Main comparison table */
+
+table.comparison-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: white;
+    font-size: 17px;
+}
+
+
+/* Table caption */
+
+.comparison-table caption {
+    background-color: #dceaf2;
+    color: #125572;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 25px;
+}
+
+
+/* Table borders and cell spacing */
+
+table.comparison-table th,
+table.comparison-table td {
+    border: 1px solid #b9cbd5;
+    padding: 25px 15px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+
+/* Table column headings */
+
+.comparison-table thead th {
+    background-color: #125572;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+/* First column containing feature names */
+
+.comparison-table tbody th {
+    background-color: #dceaf2;
+    color: #125572;
+    text-align: left;
+    font-weight: bold;
+}
+
+
+/* Alternating row colours */
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: #f0f6fa;
+}
+
+
+/* Highlight rows when the mouse moves over them */
+
+.comparison-table tbody tr:hover td {
+    background-color: #e3eef5;
+}
+
+
+/* Highlight package prices */
+
+.comparison-table .price-row td {
+    background-color: #e5f5e9;
+    color: #167342;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* Destination pictures if added later */
+
+.comparison-table img {
+    width: 100%;
+    max-width: 230px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* ===================================
+   BOOKING BUTTONS
+   =================================== */
+
+.comparison-table a.travel-btn {
+    display: inline-block;
+    background-color: #125572;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.comparison-table a.travel-btn:hover {
+    background-color: #167342;
+}
+
+
+/* ===================================
+   TRAVEL COST CALCULATOR
+   =================================== */
+
+.calculator {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-top: 6px solid #125572;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Calculator heading */
+
+.calculator h2 {
+    text-align: center;
+    color: #125572;
+    font-size: 28px;
+}
+
+.calculator > p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+
+/* Form labels */
+
+.calculator label {
+    display: block;
+    color: #125572;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+/* Dropdown menu and number input */
+
+.calculator select,
+.calculator input {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #b9cbd5;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    box-sizing: border-box;
+}
+
+
+/* Highlight selected input fields */
+
+.calculator select:focus,
+.calculator input:focus {
+    outline: 2px solid #125572;
+}
+
+
+/* Calculate Total button */
+
+#calculateButton {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: #125572;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#calculateButton:hover {
+    background-color: #167342;
+}
+
+
+/* ===================================
+   CALCULATION RESULTS
+   =================================== */
+
+#result {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* Hide the result area before calculation */
+
+#result:empty {
+    display: none;
+}
+
+
+/* Successful calculation */
+
+.success-result {
+    background-color: #e5f5e9;
+    color: #167342;
+    border: 1px solid #9bcba8;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+
+/* Highlight the final total */
+
+.total-price {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #167342;
+}
+
+
+/* Invalid input message */
+
+.error-result {
+    background-color: #fce8e8;
+    color: #a32121;
+    border: 1px solid #e5aaaa;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+
+/* ===================================
+   IMPORTANT TRAVEL INFORMATION
+   =================================== */
+
+.demo-notice {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #e3eef5;
+    border-left: 5px solid #125572;
+    border-radius: 5px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+@media screen and (max-width: 768px) {
+
+    .page-intro {
+        margin: 10px;
+        padding: 25px 15px;
+    }
+
+    .page-intro h2 {
+        font-size: 27px;
+    }
+
+    .comparison-section {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 15px;
+    }
+
+    .calculator {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .demo-notice {
+        margin: 20px 15px;
+    }
+}

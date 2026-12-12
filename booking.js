@@ -11,7 +11,13 @@ const today = new Date();
 start.min = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, "0"),
     String(today.getDate()).padStart(2, "0")].join("-");
 
+const photo = document.getElementById("destination-photo");
+const imageFolder = new URL(".", photo.src);
+
 function updateEstimate() {
+    const file = destination.value.toLowerCase().replaceAll(" ", "") + ".jpg";
+    photo.src = new URL(file, imageFolder).href;
+    photo.alt = "View of " + destination.value;
     const price = Number(packageSelect.selectedOptions[0].dataset.price);
     const count = estimateGuests.valueAsNumber;
     if (!price) {
